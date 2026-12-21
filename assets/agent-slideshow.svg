@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1100" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </linearGradient>
+    <style>
+      @keyframes slide1 { 0%, 20% { opacity: 1; transform: translateY(0); } 25%, 100% { opacity: 0; transform: translateY(-20px); } }
+      @keyframes slide2 { 0%, 25% { opacity: 0; transform: translateY(20px); } 30%, 50% { opacity: 1; transform: translateY(0); } 55%, 100% { opacity: 0; transform: translateY(-20px); } }
+      @keyframes slide3 { 0%, 55% { opacity: 0; transform: translateY(20px); } 60%, 80% { opacity: 1; transform: translateY(0); } 85%, 100% { opacity: 0; transform: translateY(-20px); } }
+      @keyframes slide4 { 0%, 85% { opacity: 0; transform: translateY(20px); } 90%, 98% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-20px); } }
+      .slide { font-family: 'Inter', system-ui, sans-serif; }
+      .slide-1 { animation: slide1 20s infinite; }
+      .slide-2 { animation: slide2 20s infinite; }
+      .slide-3 { animation: slide3 20s infinite; }
+      .slide-4 { animation: slide4 20s infinite; }
+    </style>
+  </defs>
+
+  <rect width="1100" height="220" rx="14" fill="url(#cardBg)"/>
+  <rect width="1100" height="220" rx="14" stroke="#2a2a2a" stroke-width="1"/>
+
+  <!-- Slide 1: Agentic OS -->
+  <g class="slide slide-1">
+    <text x="50" y="80" fill="#ccff00" font-size="28" font-weight="800">AGENTIC ECOSYSTEM</text>
+    <text x="50" y="125" fill="#a0a0a0" font-size="18">Autonomous workflows powered by Claude Code &amp; MCP</text>
+    <rect x="50" y="150" width="120" height="30" rx="6" fill="#ccff0033" stroke="#ccff00" stroke-width="1"/>
+    <text x="110" y="170" text-anchor="middle" fill="#ccff00" font-size="14" font-weight="600">ORCHESTRATION</text>
+  </g>
+
+  <!-- Slide 2: Real-time Data -->
+  <g class="slide slide-2">
+    <text x="50" y="80" fill="#00ffcc" font-size="28" font-weight="800">REAL-TIME INTELLIGENCE</text>
+    <text x="50" y="125" fill="#a0a0a0" font-size="18">Streaming data pipelines and live feedback loops</text>
+    <rect x="50" y="150" width="120" height="30" rx="6" fill="#00ffcc33" stroke="#00ffcc" stroke-width="1"/>
+    <text x="110" y="170" text-anchor="middle" fill="#00ffcc" font-size="14" font-weight="600">DATA PIPELINES</text>
+  </g>
+
+  <!-- Slide 3: Secure-by-Design -->
+  <g class="slide slide-3">
+    <text x="50" y="80" fill="#ff3366" font-size="28" font-weight="800">SECURE BY DESIGN</text>
+    <text x="50" y="125" fill="#a0a0a0" font-size="18">Hardened architectures for mission-critical deployments</text>
+    <rect x="50" y="150" width="120" height="30" rx="6" fill="#ff336633" stroke="#ff3366" stroke-width="1"/>
+    <text x="110" y="170" text-anchor="middle" fill="#ff3366" font-size="14" font-weight="600">ZERO TRUST</text>
+  </g>
+
+  <!-- Slide 4: Future Tech -->
+  <g class="slide slide-4">
+    <text x="50" y="80" fill="#ffffff" font-size="28" font-weight="800">NEXT GEN FRONTEND</text>
+    <text x="50" y="125" fill="#a0a0a0" font-size="18">Crafting interfaces that bridge human and machine intent</text>
+    <rect x="50" y="150" width="120" height="30" rx="6" fill="#ffffff33" stroke="#ffffff" stroke-width="1"/>
+    <text x="110" y="170" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600">INTERFACE</text>
+  </g>
+</svg>

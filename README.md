@@ -1,12 +1,20 @@
 <div align="center">
 
-<!-- Header Banner matching the dark matte + acid lime portfolio aesthetic -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:121808,100:0A0A0A&height=210&section=header&text=dev-ashy&fontSize=72&fontColor=CCFF00&fontAlignY=42&desc=Ashraf%20Abdulrazak%20%E2%80%A2%20Full-Stack%20Developer%20%26%20Builder&descSize=18&descColor=D4D4D8&descAlignY=67&animation=fadeIn" width="100%" alt="dev-ashy header" />
+<!-- Header Banner -->
+<img src="assets/hero-banner.svg" width="100%" alt="dev-ashy header" />
+
+<!-- Tech Marquee -->
+<img src="assets/tech-marquee.svg" width="100%" alt="Tech Stack Marquee" />
 
 <!-- Animated Subheadline (replace the first line with your exact portfolio tagline if different) -->
 <a href="https://dev-ashy-m.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=CCFF00&center=true&vCenter=true&width=640&lines=I+build+software+that+ships.;Web+%E2%80%A2+Mobile+%E2%80%A2+Desktop+%E2%80%A2+AI+Systems.;Full-Stack+Engineering+%26+Cybersecurity.;Fast+interfaces.+Clean+architecture." alt="Typing SVG" />
 </a>
+
+<br /><br />
+
+<!-- Agent Slideshow -->
+<img src="assets/agent-slideshow.svg" width="100%" alt="Agentic Ecosystem Slideshow" />
 
 <br /><br />
 
@@ -20,8 +28,8 @@
 <a href="https://youtube.com/@YOUR_YOUTUBE_HANDLE">
   <img src="https://img.shields.io/badge/YouTube-DEV--ASHY-141414?style=for-the-badge&logo=youtube&logoColor=CCFF00&labelColor=0A0A0A" alt="YouTube" />
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers">
-  <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=for-the-badge&color=141414&labelColor=0A0A0A&logo=github&logoColor=CCFF00" alt="GitHub Followers" />
+<a href="https://github.com/Dev-Ashy?tab=followers">
+  <img src="https://img.shields.io/github/followers/Dev-Ashy?label=Followers&style=for-the-badge&color=141414&labelColor=0A0A0A&logo=github&logoColor=CCFF00" alt="GitHub Followers" />
 </a>
 
 </div>
@@ -145,17 +153,17 @@ $ cat focus.json
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=0A0A0A&title_color=CCFF00&icon_color=CCFF00&text_color=E4E4E7&border_color=262626&include_all_commits=true" alt="GitHub Stats" />
+<a href="https://github.com/Dev-Ashy">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dev-Ashy&show_icons=true&bg_color=0A0A0A&title_color=CCFF00&icon_color=CCFF00&text_color=E4E4E7&border_color=262626&include_all_commits=true" alt="GitHub Stats" />
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=0A0A0A&title_color=CCFF00&text_color=E4E4E7&border_color=262626" alt="Top Languages" />
+<a href="https://github.com/Dev-Ashy">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Ashy&layout=compact&bg_color=0A0A0A&title_color=CCFF00&text_color=E4E4E7&border_color=262626" alt="Top Languages" />
 </a>
 
 <br />
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&background=0A0A0A&border=262626&stroke=262626&ring=CCFF00&fire=CCFF00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=CCFF00&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
+<a href="https://github.com/Dev-Ashy">
+  <img src="https://streak-stats.demolab.com?user=Dev-Ashy&background=0A0A0A&border=262626&stroke=262626&ring=CCFF00&fire=CCFF00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=CCFF00&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
 </a>
 
 </div>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="dev-ashy header banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A09"/>
+      <stop offset="52%" stop-color="#111808"/>
+      <stop offset="100%" stop-color="#090A09"/>
+    </linearGradient>
+    <radialGradient id="limeGlow" cx="22%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#CCFF00" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#CCFF00" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#090A09" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightGlow" cx="84%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#7CFF00" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090A09" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#CCFF00" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <style>
+      @keyframes pulseDot { 0%,100% { opacity: 1; r: 4.5; } 50% { opacity: 0.45; r: 3.5; } }
+      @keyframes floatSlow { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+      @keyframes dashMove { to { stroke-dashoffset: -48; } }
+      .dot-live { animation: pulseDot 2s ease-in-out infinite; }
+      .nodes { animation: floatSlow 6s ease-in-out infinite; }
+      .netline { stroke-dasharray: 6 6; animation: dashMove 4s linear infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#limeGlow)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#rightGlow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="15.25" fill="none" stroke="#2A3316" stroke-width="1.5"/>
+
+  <!-- Subtle AI-agent node network artwork on the right -->
+  <g class="nodes" opacity="0.88">
+    <line class="netline" x1="870" y1="84" x2="985" y2="128" stroke="#CCFF00" stroke-opacity="0.32" stroke-width="1.3"/>
+    <line class="netline" x1="985" y1="128" x2="1095" y2="74" stroke="#CCFF00" stroke-opacity="0.28" stroke-width="1.3"/>
+    <line class="netline" x1="985" y1="128" x2="1085" y2="188" stroke="#CCFF00" stroke-opacity="0.28" stroke-width="1.3"/>
+    <line class="netline" x1="985" y1="128" x2="885" y2="186" stroke="#CCFF00" stroke-opacity="0.25" stroke-width="1.3"/>
+    <line x1="870" y1="84" x2="1095" y2="74" stroke="#CCFF00" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="885" y1="186" x2="1085" y2="188" stroke="#CCFF00" stroke-opacity="0.12" stroke-width="1"/>
+
+    <!-- Center AI Core badge -->
+    <circle cx="985" cy="128" r="34" fill="#10150B" stroke="#CCFF00" stroke-opacity="0.65" stroke-width="1.5"/>
+    <circle cx="985" cy="128" r="44" fill="none" stroke="#CCFF00" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 5"/>
+    <path d="M985 110 C985 122 991 128 1003 128 C991 128 985 134 985 146 C985 134 979 128 967 128 C979 128 985 122 985 110 Z" fill="#CCFF00"/>
+
+    <!-- Outer agent/cloud nodes -->
+    <rect x="816" y="68" width="84" height="30" rx="8" fill="#111315" stroke="#30363D"/>
+    <text x="858" y="87" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#E4E4E7" text-anchor="middle">AI AGENTS</text>
+
+    <rect x="1052" y="58" width="86" height="30" rx="8" fill="#111315" stroke="#30363D"/>
+    <text x="1095" y="77" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#E4E4E7" text-anchor="middle">WEB &amp; UI</text>
+
+    <rect x="836" y="170" width="90" height="30" rx="8" fill="#111315" stroke="#30363D"/>
+    <text x="881" y="189" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#E4E4E7" text-anchor="middle">MOBILE</text>
+
+    <rect x="1044" y="172" width="94" height="30" rx="8" fill="#111315" stroke="#30363D"/>
+    <text x="1091" y="191" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#E4E4E7" text-anchor="middle">SECURITY</text>
+  </g>
+
+  <!-- Status pill -->
+  <rect x="64" y="42" width="212" height="28" rx="14" fill="#141A0C" stroke="#3D5214" stroke-width="1"/>
+  <circle class="dot-live" cx="82" cy="56" r="4.5" fill="#CCFF00"/>
+  <text x="96" y="60" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#CCFF00">AVAILABLE FOR BUILDS</text>
+
+  <!-- Brand title & tagline -->
+  <text x="64" y="146" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="74" font-weight="800" letter-spacing="-2" fill="#FFFFFF">dev-<tspan fill="#CCFF00">ashy</tspan></text>
+  <text x="66" y="186" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="500" fill="#D4D4D8">Ashraf Abdulrazak  <tspan fill="#CCFF00">•</tspan>  Full-Stack Developer &amp; AI Systems Builder</text>
+  <text x="66" y="216" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#A1A1AA">Abuja, Nigeria  ·  Web  ·  Mobile  ·  Desktop  ·  AI Automation</text>
+</svg>
